@@ -1,0 +1,450 @@
+{
+  "generated_at": "2026-12-17T07:16:58+00:00",
+  "source": {
+    "dataset": "City of Toronto Open Data \u2013 3D Massing",
+    "page": "https://open.toronto.ca/dataset/3d-massing/",
+    "name": "3DMassingShapefile_2026_WGS84.zip",
+    "year": 2026,
+    "url": "https://ckan0.cf.opendata.inter.prod-toronto.ca/dataset/387b2e3b-2a76-4199-8b3b-0b7d22e2ec10/resource/41b2075d-1aad-4b17-9f61-7bf2de404cd8/download/3dmassingshapefile_2026_wgs84.zip",
+    "last_modified": "2026-12-09T21:15:20",
+    "license": "open-government-licence-toronto",
+    "package_last_refreshed": "2026-12-09 21:15:54"
+  },
+  "count": 464376,
+  "skipped_out_of_range": 1,
+  "missing_height": 250,
+  "height": {
+    "mode": "height",
+    "fields": {
+      "height": "bldgheight",
+      "ground": "baseelev"
+    },
+    "min": 0.0,
+    "p50": 6.8,
+    "p90": 10.9,
+    "p99": 37.2,
+    "max": 553.3
+  },
+  "id_field": "buildingid",
+  "tallest": {
+    "id": 7632,
+    "h": 553.3,
+    "lon": -79.387219,
+    "lat": 43.64274
+  },
+  "bbox": [
+    -80.621285,
+    43.342037,
+    -78.918017,
+    44.348067
+  ],
+  "shards": 1024,
+  "fields": [
+    {
+      "name": "buildingid",
+      "numeric": 60000,
+      "median": 22869.5
+    },
+    {
+      "name": "source",
+      "numeric": 0,
+      "median": null
+    },
+    {
+      "name": "baseelev",
+      "numeric": 59999,
+      "median": 132.6
+    },
+    {
+      "name": "bldgheight",
+      "numeric": 59750,
+      "median": 8.6
+    },
+    {
+      "name": "tile",
+      "numeric": 0,
+      "median": null
+    },
+    {
+      "name": "pieces",
+      "numeric": 60000,
+      "median": 1.0
+    }
+  ],
+  "addresses": {
+    "source": "City of Toronto Open Data \u2013 Address Points (Municipal) \u2013 Toronto One Address Repository",
+    "page": "https://open.toronto.ca/dataset/address-points-municipal-toronto-one-address-repository/",
+    "fetched_at": "2026-12-17T07:18:09+00:00",
+    "max_dist_m": 15.0,
+    "points": 524872,
+    "no_xy": 0,
+    "in": 502793,
+    "near": 15975,
+    "unmatched": 6104,
+    "parts_with_address": 334236,
+    "parts_without_address": 130140,
+    "search_shards": [
+      "0",
+      "a",
+      "b",
+      "c",
+      "d",
+      "e",
+      "f",
+      "g",
+      "h",
+      "i",
+      "j",
+      "k",
+      "l",
+      "m",
+      "n",
+      "o",
+      "p",
+      "q",
+      "r",
+      "s",
+      "t",
+      "u",
+      "v",
+      "w",
+      "y",
+      "z"
+    ]
+  },
+  "green_roofs": {
+    "source": "City of Toronto Open Data \u2013 Building Permits \u2013 Green Roofs",
+    "page": "https://open.toronto.ca/dataset/building-permits-green-roofs/",
+    "dataset_refreshed": "2026-12-14 10:07:56.786173",
+    "joined_at": "2026-12-17T07:18:40+00:00",
+    "rule": "largest green roof area among the latest revision of each permit at the building's addresses",
+    "records": 1268,
+    "permits": 1238,
+    "with_area": 1190,
+    "matched_exact": 1007,
+    "matched_loose": 18,
+    "no_address_point": 118,
+    "address_without_building": 95,
+    "buildings_with_green_roof": 919,
+    "parts_with_green_roof": 3881,
+    "total_area_m2": 840657,
+    "breaks_m2": [
+      1,
+      434,
+      1744,
+      9035
+    ],
+    "unmatched_sample": [
+      {
+        "permit": "09 176602",
+        "address": "97 ST GEORGE ST",
+        "area_m2": 375.0,
+        "reason": "no matching address point"
+      },
+      {
+        "permit": "10 222037",
+        "address": "40 DOVERCOURT RD",
+        "area_m2": 336.0,
+        "reason": "no matching address point"
+      },
+      {
+        "permit": "10 227495",
+        "address": "11 ST ANNES RD",
+        "area_m2": 1220.0,
+        "reason": "no matching address point"
+      },
+      {
+        "permit": "11 142921",
+        "address": "635 KING ST E",
+        "area_m2": 2063.0,
+        "reason": "no matching address point"
+      },
+      {
+        "permit": "11 147390",
+        "address": "100 GARRISON RD",
+        "area_m2": 729.6,
+        "reason": "address point not inside a building"
+      },
+      {
+        "permit": "11 239542",
+        "address": "4700 KEELE ST",
+        "area_m2": 1114.0,
+        "reason": "address point not inside a building"
+      },
+      {
+        "permit": "11 276573",
+        "address": "75 IANNUZZI ST",
+        "area_m2": 593.93,
+        "reason": "no matching address point"
+      },
+      {
+        "permit": "11 279925",
+        "address": "0 ALTON TOWERS CRCL",
+        "area_m2": 700.0,
+        "reason": "no matching address point"
+      },
+      {
+        "permit": "11 284988",
+        "address": "85 HARBOUR ST",
+        "area_m2": 4363.0,
+        "reason": "no matching address point"
+      },
+      {
+        "permit": "11 287084",
+        "address": "328 ADELAIDE ST W",
+        "area_m2": 63.01,
+        "reason": "no matching address point"
+      },
+      {
+        "permit": "11 311907",
+        "address": "130 GEORGE HENRY BLVD",
+        "area_m2": 489.0,
+        "reason": "no matching address point"
+      },
+      {
+        "permit": "11 320212",
+        "address": "50 RESOURCES RD",
+        "area_m2": 0.0,
+        "reason": "no matching address point"
+      },
+      {
+        "permit": "11 322222",
+        "address": "34 HAZELTON AVE",
+        "area_m2": 82.0,
+        "reason": "no matching address point"
+      },
+      {
+        "permit": "11 325405",
+        "address": "511 BREMNER BLVD",
+        "area_m2": 693.0,
+        "reason": "no matching address point"
+      },
+      {
+        "permit": "11 327297",
+        "address": "54 BERWICK AVE",
+        "area_m2": 445.0,
+        "reason": "no matching address point"
+      },
+      {
+        "permit": "11 331561",
+        "address": "56 BLUE JAYS WAY",
+        "area_m2": 303.5,
+        "reason": "no matching address point"
+      },
+      {
+        "permit": "12 106788",
+        "address": "1901 MOUNT PLEASANT RD",
+        "area_m2": 184.9,
+        "reason": "address point not inside a building"
+      },
+      {
+        "permit": "12 148129",
+        "address": "635 KING ST E",
+        "area_m2": 1007.0,
+        "reason": "no matching address point"
+      },
+      {
+        "permit": "12 166727",
+        "address": "21 GRENVILLE ST",
+        "area_m2": 118.0,
+        "reason": "no matching address point"
+      },
+      {
+        "permit": "12 200240",
+        "address": "0 BONIS AVE",
+        "area_m2": 407.0,
+        "reason": "no matching address point"
+      },
+      {
+        "permit": "12 223573",
+        "address": "13 SUPERIOR AVE",
+        "area_m2": 387.0,
+        "reason": "no matching address point"
+      },
+      {
+        "permit": "12 266823",
+        "address": "434 ADELAIDE ST W",
+        "area_m2": 1132.0,
+        "reason": "no matching address point"
+      },
+      {
+        "permit": "12 283532",
+        "address": "48 ABELL ST",
+        "area_m2": 447.0,
+        "reason": "no matching address point"
+      },
+      {
+        "permit": "13 119998",
+        "address": "300 SILVER STAR BLVD",
+        "area_m2": 574.0,
+        "reason": "address point not inside a building"
+      },
+      {
+        "permit": "13 124990",
+        "address": "1844 BLOOR ST W",
+        "area_m2": 1113.0,
+        "reason": "no matching address point"
+      },
+      {
+        "permit": "13 131614",
+        "address": "40 SCOTT ST",
+        "area_m2": 340.97,
+        "reason": "no matching address point"
+      },
+      {
+        "permit": "13 140016",
+        "address": "4700 KEELE ST",
+        "area_m2": 20.0,
+        "reason": "address point not inside a building"
+      },
+      {
+        "permit": "13 144750",
+        "address": "90 HARBOUR ST",
+        "area_m2": 3113.4,
+        "reason": "no matching address point"
+      },
+      {
+        "permit": "13 164224",
+        "address": "927 A EGLINTON AVE W",
+        "area_m2": 204.5,
+        "reason": "no matching address point"
+      },
+      {
+        "permit": "13 197455",
+        "address": "424 ADELAIDE ST E",
+        "area_m2": 582.2,
+        "reason": "no matching address point"
+      },
+      {
+        "permit": "13 206962",
+        "address": "103 BATHURST ST",
+        "area_m2": 55.6,
+        "reason": "no matching address point"
+      },
+      {
+        "permit": "13 215227",
+        "address": "856 DUNDAS ST W",
+        "area_m2": 325.0,
+        "reason": "no matching address point"
+      },
+      {
+        "permit": "13 229440",
+        "address": "2281 YONGE ST",
+        "area_m2": 508.22,
+        "reason": "no matching address point"
+      },
+      {
+        "permit": "13 238779",
+        "address": "5298 DUNDAS ST W",
+        "area_m2": 427.0,
+        "reason": "no matching address point"
+      },
+      {
+        "permit": "13 248991",
+        "address": "87 DAVISVILLE AVE",
+        "area_m2": 172.0,
+        "reason": "no matching address point"
+      },
+      {
+        "permit": "13 249371",
+        "address": "108 BALLIOL ST",
+        "area_m2": 435.0,
+        "reason": "no matching address point"
+      },
+      {
+        "permit": "13 257546",
+        "address": "4700 KEELE ST",
+        "area_m2": 1952.0,
+        "reason": "address point not inside a building"
+      },
+      {
+        "permit": "13 275759",
+        "address": "362 WALLACE AVE",
+        "area_m2": 385.0,
+        "reason": "no matching address point"
+      },
+      {
+        "permit": "13 280536",
+        "address": "124 PEARS AVE",
+        "area_m2": 130.37,
+        "reason": "no matching address point"
+      },
+      {
+        "permit": "13 280664",
+        "address": "3829-3983 JANE ST",
+        "area_m2": 808.0,
+        "reason": "no matching address point"
+      }
+    ]
+  },
+  "charts": {
+    "unit": "City buildings (buildingid); a building's height is its tallest part",
+    "total_buildings": 440033,
+    "total_parts": 464376,
+    "height": {
+      "edges": [
+        0,
+        8,
+        20,
+        45,
+        90,
+        160,
+        300
+      ],
+      "buildings": [
+        292749,
+        142196,
+        3142,
+        1445,
+        422,
+        77,
+        2
+      ],
+      "parts": [
+        300864,
+        153477,
+        6607,
+        2614,
+        696,
+        116,
+        2
+      ]
+    },
+    "address": {
+      "labels": [
+        "Has an address",
+        "No address matched"
+      ],
+      "buildings": [
+        326924,
+        113109
+      ],
+      "parts": [
+        334236,
+        130140
+      ]
+    },
+    "greenroof": {
+      "edges": [
+        1,
+        434,
+        1744,
+        9035
+      ],
+      "buildings": [
+        439114,
+        459,
+        368,
+        82,
+        10
+      ],
+      "parts": [
+        460495,
+        1593,
+        1683,
+        488,
+        117
+      ]
+    }
+  }
+}
